@@ -10,16 +10,16 @@
 
 ## 📋 Tabla de Contenidos
 
-- [Descripción](#descripción)
-- [Características](#características)
-- [Metodología](#metodología)
-- [Dataset](#dataset)
-- [Resultados](#resultados)
-- [Instalación](#instalación)
-- [Uso](#uso)
-- [Publicaciones](#publicaciones)
-- [Tecnologías](#tecnologías)
-- [Autores](#autores)
+- [Descripción](#-descripción)
+- [Características](#-características)
+- [Metodología](#-metodología)
+- [Dataset](#-dataset)
+- [Resultados](#-resultados)
+- [Instalación](#-instalación)
+- [Uso](#-uso)
+- [Publicaciones](#-publicaciones)
+- [Tecnologías](#-tecnologías)
+- [Autores](#-autores)
 
 ---
 
